@@ -11,3 +11,7 @@ runs/
 *.h5
 *.pb
 *.tflite
+
+# Archived inference checkpoints
+!/models/**/*.pt
+!/models/**/*.pb

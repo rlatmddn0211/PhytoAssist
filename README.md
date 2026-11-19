@@ -1,4 +1,4 @@
-# PhytoAssist paper code
+# PhytoAssist code and trained models
 
 These notebooks prepare images and train the whole-plant detector, plant classifier, leaf detector, and irrigation-treatment classifier described in the PhytoAssist manuscript. `scheduling_reference.py` implements the watering-date rule used in the revision evaluation.
 
@@ -6,7 +6,7 @@ These notebooks prepare images and train the whole-plant detector, plant classif
 
 Obtain the horticultural photographs and matching annotation JSON through AI Hub. The source filenames carry the assigned irrigation-treatment codes. For the plant-identification workflow, supply YOLO-annotated detector splits and species-labeled photograph splits in the layouts below. [AI Hub Horticultural Plant Watering-Cycle Growth Data](https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&dataSetSn=71705)
 
-For inference with the archived models, use the pinned project commit. Its `saved_model` directory contains the whole-plant detector (`best1.pt`), the plant classifier (`mobilenet_plant_classifier_final_v2`), and the per-species detector and classifier directories. [Archived source and model checkpoints](https://github.com/rlatmddn0211/KT_AI-X_Project/tree/de865658dfc366511e6a9fe791ef63e0ea6e2522/saved_model)
+The trained models and weights used for the archived inference workflow are available in [models/](models/). This directory contains the plant detector, the MobileNetV2 SavedModel, and the leaf detector and treatment classifier for each of the 15 plant species. [Checkpoint layout, input formats and class order](models/README.md)
 
 ## Run the notebooks
 
@@ -22,7 +22,7 @@ Set `WORK_DIR` in the first code cell of each notebook to the same workspace. Th
 
 The preparation notebooks use pandas and OpenCV. The detector notebooks use Ultralytics and a CUDA GPU. The archived whole-plant detector records Ultralytics 8.3.228. The classifier notebooks use TensorFlow, NumPy, Pillow, and Matplotlib. The archived MobileNetV2 notebook specifies TensorFlow 2.13.0. Use a Python and CUDA environment compatible with the framework versions for the notebook you are running.
 
-The notebooks retain the archived training settings. Workspace paths are configurable, the plant classifier uses TensorFlow's SavedModel export with the original serving signature, and notebook outputs are cleared. The leaf-preparation notebook draws a new source-photo split when run. Refer to the pinned checkpoint for the historical inference model.
+The notebooks retain the archived training settings. Workspace paths are configurable, the plant classifier uses TensorFlow's SavedModel export with the original serving signature, and notebook outputs are cleared. The leaf-preparation notebook draws a new source-photo split when run. See [models/](models/) for the archived inference checkpoints.
 
 ## Check the watering-date rule
 

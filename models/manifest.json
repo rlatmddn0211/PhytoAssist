@@ -1,0 +1,793 @@
+{
+  "source_repository": "https://github.com/rlatmddn0211/KT_AI-X_Project",
+  "source_commit": "de865658dfc366511e6a9fe791ef63e0ea6e2522",
+  "species_output_order": [
+    {
+      "index": 0,
+      "id": "lady-palm",
+      "label": "Lady palm",
+      "source_label": "관음죽"
+    },
+    {
+      "index": 1,
+      "id": "zz-plant",
+      "label": "ZZ plant",
+      "source_label": "금전수"
+    },
+    {
+      "index": 2,
+      "id": "dumb-cane",
+      "label": "Dumb cane",
+      "source_label": "디펜바키아"
+    },
+    {
+      "index": 3,
+      "id": "monstera",
+      "label": "Monstera",
+      "source_label": "몬스테라"
+    },
+    {
+      "index": 4,
+      "id": "bengal-rubber-plant",
+      "label": "Bengal rubber plant",
+      "source_label": "벵갈고무나무"
+    },
+    {
+      "index": 5,
+      "id": "boston-fern",
+      "label": "Boston fern",
+      "source_label": "보스턴고사리"
+    },
+    {
+      "index": 6,
+      "id": "water-hyacinth",
+      "label": "Water hyacinth",
+      "source_label": "부레옥잠"
+    },
+    {
+      "index": 7,
+      "id": "cactus",
+      "label": "Cactus",
+      "source_label": "선인장"
+    },
+    {
+      "index": 8,
+      "id": "african-spear-plant",
+      "label": "African spear plant",
+      "source_label": "스투키"
+    },
+    {
+      "index": 9,
+      "id": "peace-lily",
+      "label": "Peace lily",
+      "source_label": "스파티필럼"
+    },
+    {
+      "index": 10,
+      "id": "orange-jasmine",
+      "label": "Orange jasmine",
+      "source_label": "오렌지쟈스민"
+    },
+    {
+      "index": 11,
+      "id": "olive-tree",
+      "label": "Olive tree",
+      "source_label": "올리브나무"
+    },
+    {
+      "index": 12,
+      "id": "parlour-palm",
+      "label": "Parlour palm",
+      "source_label": "테이블야자"
+    },
+    {
+      "index": 13,
+      "id": "moth-orchid",
+      "label": "Moth orchid",
+      "source_label": "호접란"
+    },
+    {
+      "index": 14,
+      "id": "dwarf-umbrella-tree",
+      "label": "Dwarf umbrella tree",
+      "source_label": "홍콩야자"
+    }
+  ],
+  "treatment_output_order": [
+    "normal",
+    "overwatered",
+    "underwatered"
+  ],
+  "plant_detection": {
+    "path": "models/plant-detection/yolov8n.pt",
+    "architecture": "YOLOv8n",
+    "format": "Ultralytics checkpoint",
+    "source_path": "saved_model/best1.pt",
+    "input_resolution": "640",
+    "files": [
+      {
+        "path": "models/plant-detection/yolov8n.pt",
+        "bytes": 6256881,
+        "sha256": "5f5d07f4f2a2dbbe685f6c6008cb83bc27f5a186e6bef2cc3f6b75c7ec5dc882"
+      }
+    ]
+  },
+  "species_classification": {
+    "path": "models/species-classification/mobilenet-v2",
+    "architecture": "MobileNetV2",
+    "format": "TensorFlow SavedModel",
+    "source_path": "saved_model/mobilenet_plant_classifier_final_v2",
+    "signature": "serving_default",
+    "files": [
+      {
+        "path": "models/species-classification/mobilenet-v2/fingerprint.pb",
+        "bytes": 76,
+        "sha256": "49d0278801abe92d9fea8bc645b89e0257d3638738b0cd1c15b4162674d32259"
+      },
+      {
+        "path": "models/species-classification/mobilenet-v2/saved_model.pb",
+        "bytes": 1593923,
+        "sha256": "29a865dffe9d9dd8e4c939dd2d3abd48ed003e9a0fcbd7043c3a848ebff0849b"
+      },
+      {
+        "path": "models/species-classification/mobilenet-v2/variables/variables.data-00000-of-00001",
+        "bytes": 19450019,
+        "sha256": "c4d9a2f2692a349b34aa2ff54d3544e993c081866ce578e2fff675d62c5aa684"
+      },
+      {
+        "path": "models/species-classification/mobilenet-v2/variables/variables.index",
+        "bytes": 29770,
+        "sha256": "d9a6fed422a07dfbc41e99f6aee3d386676f95eeae4039037961bf515f2780f7"
+      }
+    ]
+  },
+  "leaf_detection": {
+    "lady-palm": {
+      "path": "models/leaf-detection/lady-palm.pt",
+      "architecture": "YOLO11n",
+      "format": "Ultralytics checkpoint",
+      "source_path": "saved_model/yolo_log/관음죽_yolo-20251122T123532Z-1-001/관음죽_yolo/detect/stage2_1280_ft/weights/best.pt",
+      "input_resolution": "1280",
+      "files": [
+        {
+          "path": "models/leaf-detection/lady-palm.pt",
+          "bytes": 5556177,
+          "sha256": "c8a7e4173356ad807913500d3a6ebad177e11256df76419c49de032e12b44d68"
+        }
+      ]
+    },
+    "zz-plant": {
+      "path": "models/leaf-detection/zz-plant.pt",
+      "architecture": "YOLO11n",
+      "format": "Ultralytics checkpoint",
+      "source_path": "saved_model/yolo_log/금전수_yolo/detect/stage2_1280_ft/weights/best.pt",
+      "input_resolution": "1280",
+      "files": [
+        {
+          "path": "models/leaf-detection/zz-plant.pt",
+          "bytes": 5556177,
+          "sha256": "647f3709c2a8f6a679838502d303e57e337bbe47b65e72e94c61bb7dda8ca0a1"
+        }
+      ]
+    },
+    "dumb-cane": {
+      "path": "models/leaf-detection/dumb-cane.pt",
+      "architecture": "YOLO11n",
+      "format": "Ultralytics checkpoint",
+      "source_path": "saved_model/yolo_log/디펜바키아_yolo/detect/stage2_1280_ft/weights/best.pt",
+      "input_resolution": "1280",
+      "files": [
+        {
+          "path": "models/leaf-detection/dumb-cane.pt",
+          "bytes": 5556177,
+          "sha256": "52acc50795bab83779edc7b530028547e5438a78b1ad39b06803940fdea3d34b"
+        }
+      ]
+    },
+    "monstera": {
+      "path": "models/leaf-detection/monstera.pt",
+      "architecture": "YOLO11n",
+      "format": "Ultralytics checkpoint",
+      "source_path": "saved_model/yolo_log/몬스테라_yolo/detect/stage2_1280_ft/weights/best.pt",
+      "input_resolution": "1280",
+      "files": [
+        {
+          "path": "models/leaf-detection/monstera.pt",
+          "bytes": 5556177,
+          "sha256": "5c9ea787d2a10de0f35faa85312d77f2b67265860aa069b74f09225b22065445"
+        }
+      ]
+    },
+    "bengal-rubber-plant": {
+      "path": "models/leaf-detection/bengal-rubber-plant.pt",
+      "architecture": "YOLO11n",
+      "format": "Ultralytics checkpoint",
+      "source_path": "saved_model/yolo_log/벵갈고무나무_yolo/detect/stage2_1280_ft/weights/best.pt",
+      "input_resolution": "1280",
+      "files": [
+        {
+          "path": "models/leaf-detection/bengal-rubber-plant.pt",
+          "bytes": 5556177,
+          "sha256": "25c2a03bcd7767ef6ffb8948b0e70cfb200ea468d2265d45bf78798d06dafa8b"
+        }
+      ]
+    },
+    "boston-fern": {
+      "path": "models/leaf-detection/boston-fern.pt",
+      "architecture": "YOLO11n",
+      "format": "Ultralytics checkpoint",
+      "source_path": "saved_model/yolo_log/보스턴고사리_yolo/detect/stage1_960/weights/best.pt",
+      "input_resolution": "960",
+      "files": [
+        {
+          "path": "models/leaf-detection/boston-fern.pt",
+          "bytes": 5508305,
+          "sha256": "31d913d55413c78108195125164a7e4beb006d4320a1627ec004594e54d4cfe3"
+        }
+      ]
+    },
+    "water-hyacinth": {
+      "path": "models/leaf-detection/water-hyacinth.pt",
+      "architecture": "YOLO11n",
+      "format": "Ultralytics checkpoint",
+      "source_path": "saved_model/yolo_log/부레옥잠_yolo/detect/stage2_1280_ft/weights/best.pt",
+      "input_resolution": "1280",
+      "files": [
+        {
+          "path": "models/leaf-detection/water-hyacinth.pt",
+          "bytes": 5556177,
+          "sha256": "21ad23b42fba3ced52c4f0e48c51e6ca90a1058c8fc3f293d96c3ac98492cb4e"
+        }
+      ]
+    },
+    "cactus": {
+      "path": "models/leaf-detection/cactus.pt",
+      "architecture": "YOLO11n",
+      "format": "Ultralytics checkpoint",
+      "source_path": "saved_model/yolo_log/선인장_yolo/detect/stage2_1280_ft/weights/best.pt",
+      "input_resolution": "1280",
+      "files": [
+        {
+          "path": "models/leaf-detection/cactus.pt",
+          "bytes": 5556177,
+          "sha256": "811d84f30b20c56993ad00bc837dd2c0561223faf806b6443b051391aa471b50"
+        }
+      ]
+    },
+    "african-spear-plant": {
+      "path": "models/leaf-detection/african-spear-plant.pt",
+      "architecture": "YOLO11n",
+      "format": "Ultralytics checkpoint",
+      "source_path": "saved_model/yolo_log/스투키_yolo/detect/stage2_1280_ft/weights/best.pt",
+      "input_resolution": "1280",
+      "files": [
+        {
+          "path": "models/leaf-detection/african-spear-plant.pt",
+          "bytes": 5556177,
+          "sha256": "9e142597eef4a1f66679a47600f55eef470ea6d9cfea64f8aa7203fa16989691"
+        }
+      ]
+    },
+    "peace-lily": {
+      "path": "models/leaf-detection/peace-lily.pt",
+      "architecture": "YOLO11n",
+      "format": "Ultralytics checkpoint",
+      "source_path": "saved_model/yolo_log/스파티필럼_yolo/detect/stage2_1280_ft/weights/best.pt",
+      "input_resolution": "1280",
+      "files": [
+        {
+          "path": "models/leaf-detection/peace-lily.pt",
+          "bytes": 5556177,
+          "sha256": "953cee132ed543e8ae9c7bdfb97508692f83f72e9dcfbb158a494a59179f93a5"
+        }
+      ]
+    },
+    "orange-jasmine": {
+      "path": "models/leaf-detection/orange-jasmine.pt",
+      "architecture": "YOLO11n",
+      "format": "Ultralytics checkpoint",
+      "source_path": "saved_model/yolo_log/오렌지쟈스민_yolo/detect/stage2_1280_ft/weights/best.pt",
+      "input_resolution": "1280",
+      "files": [
+        {
+          "path": "models/leaf-detection/orange-jasmine.pt",
+          "bytes": 5556177,
+          "sha256": "61fff870882d3a61c0b42bd5e7edb88cf3c0dabca8879242dadb2c68030af4c0"
+        }
+      ]
+    },
+    "olive-tree": {
+      "path": "models/leaf-detection/olive-tree.pt",
+      "architecture": "YOLO11n",
+      "format": "Ultralytics checkpoint",
+      "source_path": "saved_model/yolo_log/올리브나무_yolo/detect/stage2_1280_ft/weights/best.pt",
+      "input_resolution": "1280",
+      "files": [
+        {
+          "path": "models/leaf-detection/olive-tree.pt",
+          "bytes": 5556177,
+          "sha256": "d4d94b5d9e93aa244f0cbe5d7d5df33ff4c08a7edecb6a6a590bb2faa1695ba4"
+        }
+      ]
+    },
+    "parlour-palm": {
+      "path": "models/leaf-detection/parlour-palm.pt",
+      "architecture": "YOLO11n",
+      "format": "Ultralytics checkpoint",
+      "source_path": "saved_model/yolo_log/테이블야자_yolo/detect/stage2_1280_ft/weights/best.pt",
+      "input_resolution": "1280",
+      "files": [
+        {
+          "path": "models/leaf-detection/parlour-palm.pt",
+          "bytes": 5556177,
+          "sha256": "db942aef481cf8002fca0965ab3c8302f09a6d455bb5ec20ab432fc82d5a8f85"
+        }
+      ]
+    },
+    "moth-orchid": {
+      "path": "models/leaf-detection/moth-orchid.pt",
+      "architecture": "YOLO11n",
+      "format": "Ultralytics checkpoint",
+      "source_path": "saved_model/yolo_log/호접란_yolo/detect/stage2_1280_ft/weights/best.pt",
+      "input_resolution": "1280",
+      "files": [
+        {
+          "path": "models/leaf-detection/moth-orchid.pt",
+          "bytes": 5556177,
+          "sha256": "6b3f48d1c21686e9195df24cf64a3b2f02a6d5aaedcbc8542bf47bdd51f5b1df"
+        }
+      ]
+    },
+    "dwarf-umbrella-tree": {
+      "path": "models/leaf-detection/dwarf-umbrella-tree.pt",
+      "architecture": "YOLO11n",
+      "format": "Ultralytics checkpoint",
+      "source_path": "saved_model/yolo_log/홍콩야자_yolo/detect/stage2_1280_ft/weights/best.pt",
+      "input_resolution": "1280",
+      "files": [
+        {
+          "path": "models/leaf-detection/dwarf-umbrella-tree.pt",
+          "bytes": 5556177,
+          "sha256": "de1b831f950a08adb609d9d662da5bff0aef042b7bda74060240362b7427aaaf"
+        }
+      ]
+    }
+  },
+  "treatment_classification": {
+    "lady-palm": {
+      "path": "models/treatment-classification/lady-palm",
+      "architecture": "MobileNetV3-Large",
+      "format": "TensorFlow SavedModel",
+      "source_path": "saved_model/mobilenetv3_log/관음죽_mobilenetv3_large_best(final)_savedmodel_FINAL_K3_V2",
+      "signature": "serving_default",
+      "files": [
+        {
+          "path": "models/treatment-classification/lady-palm/fingerprint.pb",
+          "bytes": 79,
+          "sha256": "894de31025b37662af62cf1aacfa098fe398255e9625ce04191d552fb05cb7d3"
+        },
+        {
+          "path": "models/treatment-classification/lady-palm/saved_model.pb",
+          "bytes": 1703074,
+          "sha256": "ca9d89ba8828c5249cd3d4025e3e5e7ed98af4b3de5b581f940815d149bde54e"
+        },
+        {
+          "path": "models/treatment-classification/lady-palm/variables/variables.data-00000-of-00001",
+          "bytes": 24057216,
+          "sha256": "186cf0a5e3b6d667948fd3ff0590a2fa34528932fd6e58bf72df4dbfbe0239ff"
+        },
+        {
+          "path": "models/treatment-classification/lady-palm/variables/variables.index",
+          "bytes": 29888,
+          "sha256": "049379e6deb299dd7caef485f74f64c866f121e1bf7b60e42a9d4f9d35628883"
+        }
+      ]
+    },
+    "zz-plant": {
+      "path": "models/treatment-classification/zz-plant",
+      "architecture": "MobileNetV3-Large",
+      "format": "TensorFlow SavedModel",
+      "source_path": "saved_model/mobilenetv3_log/금전수_mobilenetv3_large_best(final)_savedmodel_FINAL_K3_V2",
+      "signature": "serving_default",
+      "files": [
+        {
+          "path": "models/treatment-classification/zz-plant/fingerprint.pb",
+          "bytes": 78,
+          "sha256": "905c45dd1584644ead0248a2a0518683e469839dfcfbf8cd09ce24006b6d8d5f"
+        },
+        {
+          "path": "models/treatment-classification/zz-plant/saved_model.pb",
+          "bytes": 1702400,
+          "sha256": "804c1371320a126ea20f0842d3043c253bd243d8f110b964d029d28f042c6f54"
+        },
+        {
+          "path": "models/treatment-classification/zz-plant/variables/variables.data-00000-of-00001",
+          "bytes": 24057155,
+          "sha256": "134a58cd86d670a34732ca7860e7f0e41bcd9066217499db6376815c08d6372d"
+        },
+        {
+          "path": "models/treatment-classification/zz-plant/variables/variables.index",
+          "bytes": 29888,
+          "sha256": "f39e0c5e1528ef6943d6e4f9df3fe8ab461730a45255ce6c2f509078cfa372dc"
+        }
+      ]
+    },
+    "dumb-cane": {
+      "path": "models/treatment-classification/dumb-cane",
+      "architecture": "MobileNetV3-Large",
+      "format": "TensorFlow SavedModel",
+      "source_path": "saved_model/mobilenetv3_log/디펜바키아_mobilenetv3_large_best(final)_savedmodel_FINAL_K3_V2",
+      "signature": "serving_default",
+      "files": [
+        {
+          "path": "models/treatment-classification/dumb-cane/fingerprint.pb",
+          "bytes": 79,
+          "sha256": "12ae1018621050ad58d39f926b94c58075cb7a532f8be8ea8b4373c1a7e95c5d"
+        },
+        {
+          "path": "models/treatment-classification/dumb-cane/saved_model.pb",
+          "bytes": 1702956,
+          "sha256": "0d381bf380f1bb0b142306b9cc664c765dd6f2fcec9892e82b4b66e8f9a08fd3"
+        },
+        {
+          "path": "models/treatment-classification/dumb-cane/variables/variables.data-00000-of-00001",
+          "bytes": 24057157,
+          "sha256": "8ea617fe0b7ce26291559753f4c21dbdf58ab1d95370193ee468ab0df3afb342"
+        },
+        {
+          "path": "models/treatment-classification/dumb-cane/variables/variables.index",
+          "bytes": 29888,
+          "sha256": "0ae75c4d480d9be4ef8dcab76278abbe9ef9daefe33ff5e448772b728014de1d"
+        }
+      ]
+    },
+    "monstera": {
+      "path": "models/treatment-classification/monstera",
+      "architecture": "MobileNetV3-Large",
+      "format": "TensorFlow SavedModel",
+      "source_path": "saved_model/mobilenetv3_log/몬스테라_mobilenetv3_large_best(final)_savedmodel_FINAL_K3_V2",
+      "signature": "serving_default",
+      "files": [
+        {
+          "path": "models/treatment-classification/monstera/fingerprint.pb",
+          "bytes": 77,
+          "sha256": "4bf7ec125f73caa1c6731c8dee6a029777a4ad9e5ae848f456ea304e4a76311d"
+        },
+        {
+          "path": "models/treatment-classification/monstera/saved_model.pb",
+          "bytes": 1702956,
+          "sha256": "648b4115f40d7cf1773e6132871ad1bbc1784be9f41c7d11d23a99f47df6a923"
+        },
+        {
+          "path": "models/treatment-classification/monstera/variables/variables.data-00000-of-00001",
+          "bytes": 24057157,
+          "sha256": "abc747d787c094cfe323896399ee9452e8487c8200c8e1cacb1f1d425e626e3c"
+        },
+        {
+          "path": "models/treatment-classification/monstera/variables/variables.index",
+          "bytes": 29888,
+          "sha256": "ec97acbb0c28c865c314be95801a8c3802c420c9d7506d0b6495e27d98e32745"
+        }
+      ]
+    },
+    "bengal-rubber-plant": {
+      "path": "models/treatment-classification/bengal-rubber-plant",
+      "architecture": "MobileNetV3-Large",
+      "format": "TensorFlow SavedModel",
+      "source_path": "saved_model/mobilenetv3_log/벵갈고무나무_mobilenetv3_large_best(final)_savedmodel_FINAL_K3_V2",
+      "signature": "serving_default",
+      "files": [
+        {
+          "path": "models/treatment-classification/bengal-rubber-plant/fingerprint.pb",
+          "bytes": 79,
+          "sha256": "ea167ff99b1854b64e3547b1e158ad7442cf9e244f443dc88d80fcc7b1062d8b"
+        },
+        {
+          "path": "models/treatment-classification/bengal-rubber-plant/saved_model.pb",
+          "bytes": 1702956,
+          "sha256": "b74a60ca366a4c54943b0f201f0b9dfff9843cd6207395cde6c764164e55d701"
+        },
+        {
+          "path": "models/treatment-classification/bengal-rubber-plant/variables/variables.data-00000-of-00001",
+          "bytes": 24057157,
+          "sha256": "f9dcf7c0e119ad679949c74f2d6fe4d1c528f870bc7d609956ee69d5c814a41c"
+        },
+        {
+          "path": "models/treatment-classification/bengal-rubber-plant/variables/variables.index",
+          "bytes": 29888,
+          "sha256": "81cf0b5ae98e71457fcbd14a8e4c2c77fa851a7dff3abb53196034a609c90b4a"
+        }
+      ]
+    },
+    "boston-fern": {
+      "path": "models/treatment-classification/boston-fern",
+      "architecture": "MobileNetV3-Large",
+      "format": "TensorFlow SavedModel",
+      "source_path": "saved_model/mobilenetv3_log/보스턴고사리_mobilenetv3_large_best(final)_savedmodel_FINAL_K3_V2",
+      "signature": "serving_default",
+      "files": [
+        {
+          "path": "models/treatment-classification/boston-fern/fingerprint.pb",
+          "bytes": 78,
+          "sha256": "2f496f39367d830b1b12caaa6dff3d5d13cd65a96b27197228c44105eb17562f"
+        },
+        {
+          "path": "models/treatment-classification/boston-fern/saved_model.pb",
+          "bytes": 1710753,
+          "sha256": "cbec65e34018202fde7447d60d5fb68d15ed5c6818178f8fb892d5636b258c08"
+        },
+        {
+          "path": "models/treatment-classification/boston-fern/variables/variables.data-00000-of-00001",
+          "bytes": 24057165,
+          "sha256": "c49680030496615801def54db80913eb408794232e9fc488fa3823ed631efb31"
+        },
+        {
+          "path": "models/treatment-classification/boston-fern/variables/variables.index",
+          "bytes": 29888,
+          "sha256": "10f12c63db2a92d6cb4b40239c9368e0d38002c6c89a421d2aac7884f9cae11e"
+        }
+      ]
+    },
+    "water-hyacinth": {
+      "path": "models/treatment-classification/water-hyacinth",
+      "architecture": "MobileNetV3-Large",
+      "format": "TensorFlow SavedModel",
+      "source_path": "saved_model/mobilenetv3_log/부레옥잠_mobilenetv3_large_best(final)_savedmodel_FINAL_K3_V2",
+      "signature": "serving_default",
+      "files": [
+        {
+          "path": "models/treatment-classification/water-hyacinth/fingerprint.pb",
+          "bytes": 78,
+          "sha256": "03d6d9e55a2f638e206e9b2666c01f6f7a3be92df18f37a9af71082e10363064"
+        },
+        {
+          "path": "models/treatment-classification/water-hyacinth/saved_model.pb",
+          "bytes": 1702956,
+          "sha256": "6c4b869d986f721152465100080a44ba9e43f781dd0fac86da432e829bc2a0bf"
+        },
+        {
+          "path": "models/treatment-classification/water-hyacinth/variables/variables.data-00000-of-00001",
+          "bytes": 24057157,
+          "sha256": "75fe81d0d1dd1ae4b888b7644ae1e8f5810a5a2bfc37875f950ccc346d91c518"
+        },
+        {
+          "path": "models/treatment-classification/water-hyacinth/variables/variables.index",
+          "bytes": 29888,
+          "sha256": "650921cfc7732646eda47b63fa71a933ec1ca7fa5299c995041bd189abdf6bc4"
+        }
+      ]
+    },
+    "cactus": {
+      "path": "models/treatment-classification/cactus",
+      "architecture": "MobileNetV3-Large",
+      "format": "TensorFlow SavedModel",
+      "source_path": "saved_model/mobilenetv3_log/선인장_mobilenetv3_large_best(final)_savedmodel_FINAL_K3_V2",
+      "signature": "serving_default",
+      "files": [
+        {
+          "path": "models/treatment-classification/cactus/fingerprint.pb",
+          "bytes": 78,
+          "sha256": "b0b8f12997a79b4a367b3ba38a914dbdee4e6a144f2e9a476805d2571fdbc533"
+        },
+        {
+          "path": "models/treatment-classification/cactus/saved_model.pb",
+          "bytes": 1702956,
+          "sha256": "186f886340c9b334dee56422eb455dcd43ea87219a805488580d3f58702755e4"
+        },
+        {
+          "path": "models/treatment-classification/cactus/variables/variables.data-00000-of-00001",
+          "bytes": 24057157,
+          "sha256": "4a675a5b94e1a3187f9880b0ea431982b3e1d02f88ceeac66cb1995494d3460e"
+        },
+        {
+          "path": "models/treatment-classification/cactus/variables/variables.index",
+          "bytes": 29888,
+          "sha256": "cad396750cdb58bec3342e96362e4adef926043291d1e697d207958ae6dad6f0"
+        }
+      ]
+    },
+    "african-spear-plant": {
+      "path": "models/treatment-classification/african-spear-plant",
+      "architecture": "MobileNetV3-Large",
+      "format": "TensorFlow SavedModel",
+      "source_path": "saved_model/mobilenetv3_log/스투키_mobilenetv3_large_best(final)_savedmodel_FINAL_K3_V2",
+      "signature": "serving_default",
+      "files": [
+        {
+          "path": "models/treatment-classification/african-spear-plant/fingerprint.pb",
+          "bytes": 76,
+          "sha256": "1f6a7fcc72cbe7eec0cff100452b45c4eabf52c6a397dcc5336d2891fe57b7c0"
+        },
+        {
+          "path": "models/treatment-classification/african-spear-plant/saved_model.pb",
+          "bytes": 1703502,
+          "sha256": "9bcf870ef9fa19b792098ad17463a6f098f0f14c6bab9b9d087dbaed94cce873"
+        },
+        {
+          "path": "models/treatment-classification/african-spear-plant/variables/variables.data-00000-of-00001",
+          "bytes": 24057157,
+          "sha256": "721753a33483e23984fa9721c9059041c7e24e1689d9c48893b7e76e26de373d"
+        },
+        {
+          "path": "models/treatment-classification/african-spear-plant/variables/variables.index",
+          "bytes": 29888,
+          "sha256": "88881d281689ff33398f176c001c9080f9bd547087f9b1786ab5c0a73ecd557e"
+        }
+      ]
+    },
+    "peace-lily": {
+      "path": "models/treatment-classification/peace-lily",
+      "architecture": "MobileNetV3-Large",
+      "format": "TensorFlow SavedModel",
+      "source_path": "saved_model/mobilenetv3_log/스파티필럼_mobilenetv3_large_best(final)_savedmodel_FINAL_K3_V2",
+      "signature": "serving_default",
+      "files": [
+        {
+          "path": "models/treatment-classification/peace-lily/fingerprint.pb",
+          "bytes": 79,
+          "sha256": "ebb39951ff931f579ab6559e3e7c07bf1a135c8f74c68df169bb59e23366831d"
+        },
+        {
+          "path": "models/treatment-classification/peace-lily/saved_model.pb",
+          "bytes": 1703502,
+          "sha256": "a39340cab12468d92258fa949d73213ace3bbfd2431d2930680a00891fb31b45"
+        },
+        {
+          "path": "models/treatment-classification/peace-lily/variables/variables.data-00000-of-00001",
+          "bytes": 24057157,
+          "sha256": "0b2491e0791aca7fe2448b1287b6225cad53986fe36523d7f8399fe556320e10"
+        },
+        {
+          "path": "models/treatment-classification/peace-lily/variables/variables.index",
+          "bytes": 29888,
+          "sha256": "47a4fa70f21ed844aa9fd5f9337373295644a0ef334714621771a163f291a4b0"
+        }
+      ]
+    },
+    "orange-jasmine": {
+      "path": "models/treatment-classification/orange-jasmine",
+      "architecture": "MobileNetV3-Large",
+      "format": "TensorFlow SavedModel",
+      "source_path": "saved_model/mobilenetv3_log/오렌지쟈스민_mobilenetv3_large_best(final)_savedmodel_FINAL_K3_V2",
+      "signature": "serving_default",
+      "files": [
+        {
+          "path": "models/treatment-classification/orange-jasmine/fingerprint.pb",
+          "bytes": 78,
+          "sha256": "31af11e65cfb5f552b2eb4aff37c9c8c9224850986d1d9144804187edf5bbeb2"
+        },
+        {
+          "path": "models/treatment-classification/orange-jasmine/saved_model.pb",
+          "bytes": 1703502,
+          "sha256": "ba1c83b63ca4620b57dc20f40649daf7b043614ff89e7e4e22c9064e6cf70c5d"
+        },
+        {
+          "path": "models/treatment-classification/orange-jasmine/variables/variables.data-00000-of-00001",
+          "bytes": 24057157,
+          "sha256": "bbe10b41489af053b03cfcc172753b259971ee84f26154647c70fee2095e3d63"
+        },
+        {
+          "path": "models/treatment-classification/orange-jasmine/variables/variables.index",
+          "bytes": 29888,
+          "sha256": "78410c48ae759add60abc9402404595ba8dd59fbc8c6e7bc4debf42808f97f4f"
+        }
+      ]
+    },
+    "olive-tree": {
+      "path": "models/treatment-classification/olive-tree",
+      "architecture": "MobileNetV3-Large",
+      "format": "TensorFlow SavedModel",
+      "source_path": "saved_model/mobilenetv3_log/올리브나무_mobilenetv3_large_best(final)_savedmodel_FINAL_K3_V2",
+      "signature": "serving_default",
+      "files": [
+        {
+          "path": "models/treatment-classification/olive-tree/fingerprint.pb",
+          "bytes": 77,
+          "sha256": "1f90fdd008221d24263d8ba620ac578153f1b9b5768e90597185cc30e6d8fec9"
+        },
+        {
+          "path": "models/treatment-classification/olive-tree/saved_model.pb",
+          "bytes": 1703509,
+          "sha256": "e454dd98e06cd53825a2ad2f96add77496989ed69e561c0787deb309e40f7f7b"
+        },
+        {
+          "path": "models/treatment-classification/olive-tree/variables/variables.data-00000-of-00001",
+          "bytes": 24057158,
+          "sha256": "e7c8ec8e5dfce9140920e28f7d67da9843c7c44bf21eda0c929365a4d6ccbf67"
+        },
+        {
+          "path": "models/treatment-classification/olive-tree/variables/variables.index",
+          "bytes": 29888,
+          "sha256": "c0149eca341075aeda2915217b42afc651812a24c6f2d31764525d95b98c7d8a"
+        }
+      ]
+    },
+    "parlour-palm": {
+      "path": "models/treatment-classification/parlour-palm",
+      "architecture": "MobileNetV3-Large",
+      "format": "TensorFlow SavedModel",
+      "source_path": "saved_model/mobilenetv3_log/테이블야자_mobilenetv3_large_best(final)_savedmodel_FINAL_K3_V2",
+      "signature": "serving_default",
+      "files": [
+        {
+          "path": "models/treatment-classification/parlour-palm/fingerprint.pb",
+          "bytes": 78,
+          "sha256": "c08509b89bf88f8f94389e4608aa76138d58aeb04c011f257afc9378571a8ddf"
+        },
+        {
+          "path": "models/treatment-classification/parlour-palm/saved_model.pb",
+          "bytes": 1703509,
+          "sha256": "af9de98d4a1c1a4a725c7219c5d9b5f00dcafee9d940f0d756e6b3b09861ee9d"
+        },
+        {
+          "path": "models/treatment-classification/parlour-palm/variables/variables.data-00000-of-00001",
+          "bytes": 24057158,
+          "sha256": "413a47a27ffa2726f63ba8822bf602d741f9a1f7ceb485fc9d5e0ef3f92c3cfe"
+        },
+        {
+          "path": "models/treatment-classification/parlour-palm/variables/variables.index",
+          "bytes": 29888,
+          "sha256": "36fbb7f78ba75ca78fc1f8d6efa5f5f709de2133931cf5316cf822dcfed8c6f7"
+        }
+      ]
+    },
+    "moth-orchid": {
+      "path": "models/treatment-classification/moth-orchid",
+      "architecture": "MobileNetV3-Large",
+      "format": "TensorFlow SavedModel",
+      "source_path": "saved_model/mobilenetv3_log/호접란_mobilenetv3_large_best(final)_savedmodel_FINAL_K3_V2",
+      "signature": "serving_default",
+      "files": [
+        {
+          "path": "models/treatment-classification/moth-orchid/fingerprint.pb",
+          "bytes": 79,
+          "sha256": "811193586444a8c614d659bbf20d3a2bfcbd558dab729c3aeb58e851b2cecb0f"
+        },
+        {
+          "path": "models/treatment-classification/moth-orchid/saved_model.pb",
+          "bytes": 1703509,
+          "sha256": "4ccce9d4d47ac2910629eb36b5b1d8a82ce2291cb6a890907fca428b5724961a"
+        },
+        {
+          "path": "models/treatment-classification/moth-orchid/variables/variables.data-00000-of-00001",
+          "bytes": 24057158,
+          "sha256": "dbe0cad74cd056664834f64b0c1189acbb38d5ecd5f2d231013f8b85cb6e25ce"
+        },
+        {
+          "path": "models/treatment-classification/moth-orchid/variables/variables.index",
+          "bytes": 29888,
+          "sha256": "ad2f321df3a443432ef3c8de9962093d7c414b11616f520b05368df38e22203f"
+        }
+      ]
+    },
+    "dwarf-umbrella-tree": {
+      "path": "models/treatment-classification/dwarf-umbrella-tree",
+      "architecture": "MobileNetV3-Large",
+      "format": "TensorFlow SavedModel",
+      "source_path": "saved_model/mobilenetv3_log/홍콩야자_mobilenetv3_large_best(final)_savedmodel_FINAL_K3_V2",
+      "signature": "serving_default",
+      "files": [
+        {
+          "path": "models/treatment-classification/dwarf-umbrella-tree/fingerprint.pb",
+          "bytes": 77,
+          "sha256": "4ed2dceb5a4c55a32d62fb872890a806477213415d6092ab1d83d432d4f306c3"
+        },
+        {
+          "path": "models/treatment-classification/dwarf-umbrella-tree/saved_model.pb",
+          "bytes": 1702956,
+          "sha256": "feca34e3526b7111d10afbe5df45b6589384e8bfa25ca937089f28ae0e633c34"
+        },
+        {
+          "path": "models/treatment-classification/dwarf-umbrella-tree/variables/variables.data-00000-of-00001",
+          "bytes": 24057157,
+          "sha256": "5e2207e66f8d594d803c2f7036093ed1b538dd20fe5fad4e68d2b34fb390ac0e"
+        },
+        {
+          "path": "models/treatment-classification/dwarf-umbrella-tree/variables/variables.index",
+          "bytes": 29888,
+          "sha256": "f641a6c1f6856c94a74f0f2a5cbdde9ac481b9d15c67e7acb5c30b77215e44c0"
+        }
+      ]
+    }
+  }
+}
