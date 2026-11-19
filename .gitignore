@@ -1,0 +1,13 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+data/
+runs/
+*.zip
+*.pt
+*.pth
+*.keras
+*.h5
+*.pb
+*.tflite
