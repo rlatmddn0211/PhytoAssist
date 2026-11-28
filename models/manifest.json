@@ -216,13 +216,12 @@
       "path": "models/leaf-detection/boston-fern.pt",
       "architecture": "YOLO11n",
       "format": "Ultralytics checkpoint",
-      "source_path": "saved_model/yolo_log/보스턴고사리_yolo/detect/stage1_960/weights/best.pt",
-      "input_resolution": "960",
+      "input_resolution": "1280",
       "files": [
         {
           "path": "models/leaf-detection/boston-fern.pt",
-          "bytes": 5508305,
-          "sha256": "31d913d55413c78108195125164a7e4beb006d4320a1627ec004594e54d4cfe3"
+          "bytes": 16126369,
+          "sha256": "a3931110cd545590e6f356a196e140bc4e643e868e41abeec3f0a125f5196f27"
         }
       ]
     },
