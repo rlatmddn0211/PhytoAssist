@@ -2,6 +2,10 @@
 
 These notebooks prepare images and train the whole-plant detector, plant classifier, leaf detector, and irrigation-treatment classifier described in the PhytoAssist manuscript. `scheduling_reference.py` implements the watering-date rule used in the revision evaluation.
 
+## Evaluation code
+
+The evaluation scripts cover acquisition-setup splits, setup-level bootstrap, designated-leaf masking, image perturbations, full-workflow evaluation, and external PlantCLEF evaluation. [Evaluation scripts, inputs, and commands](reproducibility/README.md)
+
 ## Data and checkpoints
 
 Obtain the horticultural photographs and matching annotation JSON through AI Hub. The source filenames carry the assigned irrigation-treatment codes. For the plant-identification workflow, supply YOLO-annotated detector splits and species-labeled photograph splits in the layouts below. [AI Hub Horticultural Plant Watering-Cycle Growth Data](https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&dataSetSn=71705)
