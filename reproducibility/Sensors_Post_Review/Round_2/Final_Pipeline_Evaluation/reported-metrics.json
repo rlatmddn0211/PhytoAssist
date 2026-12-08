@@ -1,0 +1,423 @@
+{
+  "threshold": 0.9942572116851808,
+  "calibration": {
+    "criterion": "maximise acceptance with fewer than 3% non-target false acceptances on calibration",
+    "source_manifest_sha256": "24595c61a72777e3c0798574c5b6c340c9b42e636fd5a26d8542294601456d83",
+    "excluded_genera": {
+      "Dracaena": 3,
+      "Sansevieria": 6
+    },
+    "target_n": 104,
+    "target_accepted": 8,
+    "non_target_n": 92,
+    "non_target_accepted": 2
+  },
+  "fixed_test": {
+    "manifest_sha256": "e6d775d930c6f1012df609bf6c72c591e084cc7ecf1e614b01d7d8c647a41f15",
+    "internal_plant_identification": {
+      "full": {
+        "acceptance": {
+          "count": 952,
+          "denominator": 1800,
+          "rate": 0.5288888888888889,
+          "wilson_95ci": [
+            0.5057920416667369,
+            0.551862692617945
+          ]
+        },
+        "accepted_and_correct_all_targets": {
+          "count": 952,
+          "denominator": 1800,
+          "rate": 0.5288888888888889,
+          "wilson_95ci": [
+            0.5057920416667369,
+            0.551862692617945
+          ]
+        },
+        "accuracy_among_accepted": {
+          "count": 952,
+          "denominator": 952,
+          "rate": 1.0,
+          "wilson_95ci": [
+            0.9959810711439179,
+            1.0
+          ]
+        },
+        "accuracy_before_gate": {
+          "count": 1693,
+          "denominator": 1800,
+          "rate": 0.9405555555555556,
+          "wilson_95ci": [
+            0.9286652798839102,
+            0.9505694179574881
+          ]
+        },
+        "correct_rejected": 741,
+        "incorrect_rejected": 107
+      },
+      "outside_ts": {
+        "acceptance": {
+          "count": 195,
+          "denominator": 400,
+          "rate": 0.4875,
+          "wilson_95ci": [
+            0.4388685044431795,
+            0.5363693029151779
+          ]
+        },
+        "accepted_and_correct_all_targets": {
+          "count": 195,
+          "denominator": 400,
+          "rate": 0.4875,
+          "wilson_95ci": [
+            0.4388685044431795,
+            0.5363693029151779
+          ]
+        },
+        "accuracy_among_accepted": {
+          "count": 195,
+          "denominator": 195,
+          "rate": 1.0,
+          "wilson_95ci": [
+            0.9806807954262788,
+            1.0
+          ]
+        },
+        "accuracy_before_gate": {
+          "count": 372,
+          "denominator": 400,
+          "rate": 0.93,
+          "wilson_95ci": [
+            0.9006910535722495,
+            0.9511283733002555
+          ]
+        },
+        "correct_rejected": 177,
+        "incorrect_rejected": 28
+      },
+      "reserved_inside_ts": {
+        "acceptance": {
+          "count": 757,
+          "denominator": 1400,
+          "rate": 0.5407142857142857,
+          "wilson_95ci": [
+            0.514534233052633,
+            0.5666715179840733
+          ]
+        },
+        "accepted_and_correct_all_targets": {
+          "count": 757,
+          "denominator": 1400,
+          "rate": 0.5407142857142857,
+          "wilson_95ci": [
+            0.514534233052633,
+            0.5666715179840733
+          ]
+        },
+        "accuracy_among_accepted": {
+          "count": 757,
+          "denominator": 757,
+          "rate": 1.0,
+          "wilson_95ci": [
+            0.9949510390421568,
+            1.0
+          ]
+        },
+        "accuracy_before_gate": {
+          "count": 1321,
+          "denominator": 1400,
+          "rate": 0.9435714285714286,
+          "wilson_95ci": [
+            0.9302262496127011,
+            0.9544890379977319
+          ]
+        },
+        "correct_rejected": 564,
+        "incorrect_rejected": 79
+      }
+    },
+    "location_held_out": {
+      "accepted": 952,
+      "calendar_action_and_date_match": 1384,
+      "calendar_action_match": 1384,
+      "calendar_date_match": 1569,
+      "calendar_scenarios": 5040,
+      "inputs": 1800,
+      "joint_ci95_within_observed_locations": [
+        0.16555555555555557,
+        0.2872222222222222
+      ],
+      "joint_match": 403,
+      "joint_rate": 0.2238888888888889,
+      "n_setups": 90,
+      "outside_ts": 400,
+      "plant_fallback": 29,
+      "species_correct": 1693,
+      "treatment_output": 938,
+      "usable_leaf": 938
+    },
+    "photo_random": {
+      "accepted": 952,
+      "calendar_action_and_date_match": 2217,
+      "calendar_action_match": 2217,
+      "calendar_date_match": 2268,
+      "calendar_scenarios": 5040,
+      "inputs": 1800,
+      "joint_ci95_within_observed_locations": [
+        0.37,
+        0.5194444444444445
+      ],
+      "joint_match": 798,
+      "joint_rate": 0.44333333333333336,
+      "n_setups": 90,
+      "outside_ts": 400,
+      "plant_fallback": 29,
+      "species_correct": 1693,
+      "treatment_output": 938,
+      "usable_leaf": 938
+    },
+    "paired_comparison": {
+      "both_correct": 370,
+      "control_minus_heldout": 0.21944444444444444,
+      "neither_correct": 969,
+      "only_control_correct": 428,
+      "only_heldout_correct": 33,
+      "paired_setup_bootstrap_95ci_within_locations": [
+        0.16166666666666665,
+        0.28
+      ],
+      "photos": 1800
+    },
+    "location_held_out_confusion_counts": {
+      "normal": {
+        "no_output": 325,
+        "normal": 126,
+        "overwatered": 70,
+        "underwatered": 79
+      },
+      "overwatered": {
+        "no_output": 266,
+        "normal": 122,
+        "overwatered": 117,
+        "underwatered": 95
+      },
+      "underwatered": {
+        "no_output": 271,
+        "normal": 109,
+        "overwatered": 60,
+        "underwatered": 160
+      }
+    },
+    "photos_outside_training_source": {
+      "accepted": 195,
+      "calendar_action_and_date_match": 210,
+      "calendar_action_match": 210,
+      "calendar_date_match": 263,
+      "calendar_scenarios": 1080,
+      "inputs": 400,
+      "joint_ci95_within_observed_locations": [
+        0.09,
+        0.2825
+      ],
+      "joint_match": 70,
+      "joint_rate": 0.175,
+      "n_setups": 20,
+      "outside_ts": 400,
+      "plant_fallback": 13,
+      "species_correct": 372,
+      "treatment_output": 182,
+      "usable_leaf": 182
+    },
+    "location_held_out_development_overlap": 0,
+    "location_held_out_models_audited": 30
+  },
+  "plantclef_2022": {
+    "target_identification": {
+      "acceptance": {
+        "count": 15,
+        "denominator": 239,
+        "rate": 0.06276150627615062,
+        "wilson_95ci": [
+          0.038399662764336984,
+          0.10095652042216541
+        ]
+      },
+      "accepted_and_correct_all_targets": {
+        "count": 7,
+        "denominator": 239,
+        "rate": 0.029288702928870293,
+        "wilson_95ci": [
+          0.014258437664931442,
+          0.05921113753584864
+        ]
+      },
+      "accuracy_among_accepted": {
+        "count": 7,
+        "denominator": 15,
+        "rate": 0.4666666666666667,
+        "wilson_95ci": [
+          0.24809535365737398,
+          0.698830199745016
+        ]
+      },
+      "accuracy_before_gate": {
+        "count": 72,
+        "denominator": 239,
+        "rate": 0.301255230125523,
+        "wilson_95ci": [
+          0.24660857740248887,
+          0.362189687682285
+        ]
+      },
+      "correct_rejected": 65,
+      "incorrect_rejected": 159
+    },
+    "non_target_rejection": {
+      "count": 287,
+      "denominator": 307,
+      "rate": 0.9348534201954397,
+      "wilson_95ci": [
+        0.9015235489943771,
+        0.9574352302269502
+      ]
+    },
+    "roc_auroc": 0.5437149905278509,
+    "roc_auroc_95ci_stratified_bootstrap": [
+      0.4963808212830333,
+      0.5917176618102027
+    ]
+  },
+  "whole_plant_detector": {
+    "checkpoint_epoch": 123,
+    "development_photos": {
+      "train": 106,
+      "val": 13
+    },
+    "epochs_run": 150,
+    "imgsz": 640,
+    "selection_criterion": "validation fitness",
+    "stage_checkpoint_sha256": "45f4339c2ffd1f08cfc132503c4e3e8e2d58a99a83999a98431db7941bb14a26",
+    "training_csv_sha256": "9d7b54d0ef338d3412df6ffa9ce536ca87ea4d07432f533e3cb84e9d939a9e20",
+    "validation_at_checkpoint": {
+      "metrics/mAP50(B)": 0.995,
+      "metrics/mAP50-95(B)": 0.83434,
+      "metrics/precision(B)": 0.99598,
+      "metrics/recall(B)": 1.0
+    }
+  },
+  "leaf_detectors_macro_average": {
+    "test": {
+      "designated_ground_truth_boxes": 3561,
+      "scored_photos": 1791,
+      "selected_photos": 1800,
+      "species_macro_means": {
+        "fitness": 0.7248300479412683,
+        "metrics/mAP50(B)": 0.8622579860252014,
+        "metrics/mAP50-95(B)": 0.7248300479412683,
+        "metrics/precision(B)": 0.887510058890004,
+        "metrics/recall(B)": 0.8002873397272147
+      }
+    },
+    "validation": {
+      "designated_ground_truth_boxes": 2546,
+      "scored_photos": 1273,
+      "selected_photos": 1273,
+      "species_macro_means": {
+        "fitness": 0.7379024604387586,
+        "metrics/mAP50(B)": 0.8724559908346935,
+        "metrics/mAP50-95(B)": 0.7379024604387586,
+        "metrics/precision(B)": 0.8735332483558523,
+        "metrics/recall(B)": 0.810652715164746
+      }
+    }
+  },
+  "leaf_aggregation": {
+    "all_inputs": {
+      "both_correct": 318,
+      "difference_setup_bootstrap_95ci": [
+        -0.01,
+        0.03890277777777758
+      ],
+      "largest_crop": {
+        "count": 379,
+        "denominator": 1800,
+        "rate": 0.21055555555555555,
+        "wilson_95ci": [
+          0.19234734572018902,
+          0.2299965665429024
+        ]
+      },
+      "largest_only_correct": 61,
+      "neither_correct": 1336,
+      "voting": {
+        "count": 403,
+        "denominator": 1800,
+        "rate": 0.2238888888888889,
+        "wilson_95ci": [
+          0.20523136255796176,
+          0.24372242706729053
+        ]
+      },
+      "voting_minus_largest": 0.013333333333333334,
+      "voting_only_correct": 85
+    },
+    "all_treatment_outputs": {
+      "both_correct": 318,
+      "difference_setup_bootstrap_95ci": [
+        -0.02016473669699476,
+        0.0750508218816186
+      ],
+      "largest_crop": {
+        "count": 379,
+        "denominator": 938,
+        "rate": 0.40405117270788915,
+        "wilson_95ci": [
+          0.3731013090827383,
+          0.43578372319712866
+        ]
+      },
+      "largest_only_correct": 61,
+      "neither_correct": 474,
+      "voting": {
+        "count": 403,
+        "denominator": 938,
+        "rate": 0.42963752665245203,
+        "wilson_95ci": [
+          0.3983087495224509,
+          0.46154027414945153
+        ]
+      },
+      "voting_minus_largest": 0.0255863539445629,
+      "voting_only_correct": 85
+    },
+    "multiple_crops": {
+      "both_correct": 301,
+      "difference_setup_bootstrap_95ci": [
+        -0.0218648414672302,
+        0.07762808695928547
+      ],
+      "largest_crop": {
+        "count": 362,
+        "denominator": 880,
+        "rate": 0.4113636363636364,
+        "wilson_95ci": [
+          0.3793053546341803,
+          0.4441924022959481
+        ]
+      },
+      "largest_only_correct": 61,
+      "neither_correct": 433,
+      "voting": {
+        "count": 386,
+        "denominator": 880,
+        "rate": 0.43863636363636366,
+        "wilson_95ci": [
+          0.4061878536153266,
+          0.47161828579783915
+        ]
+      },
+      "voting_minus_largest": 0.02727272727272727,
+      "voting_only_correct": 85
+    }
+  }
+}

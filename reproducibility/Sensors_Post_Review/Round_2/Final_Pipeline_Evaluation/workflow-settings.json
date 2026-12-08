@@ -1,0 +1,372 @@
+{
+  "tau": 0.9942572116851808,
+  "test_n": 1800,
+  "test_sha256": "e6d775d930c6f1012df609bf6c72c591e084cc7ecf1e614b01d7d8c647a41f15",
+  "outside_training_source_n": 400,
+  "names": {
+    "01": "스투키",
+    "02": "선인장",
+    "03": "금전수",
+    "04": "테이블야자",
+    "05": "홍콩야자",
+    "06": "호접란",
+    "07": "스파티필럼",
+    "08": "보스턴고사리",
+    "09": "몬스테라",
+    "10": "부레옥잠",
+    "11": "올리브나무",
+    "12": "오렌지쟈스민",
+    "13": "관음죽",
+    "14": "벵갈고무나무",
+    "15": "디펜바키아"
+  },
+  "inference_device": "cpu",
+  "species_order": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15"
+  ],
+  "state_order": [
+    "normal",
+    "overwatered",
+    "underwatered"
+  ],
+  "plant_imgsz": 640,
+  "species_input": 299,
+  "state_input": 224,
+  "leaf_imgsz": 1280,
+  "leaf_conf_sequence": [
+    0.18,
+    0.15,
+    0.1
+  ],
+  "whole_plant_conf": 0.25,
+  "rule_sha256": "7992e3adcd5d4d290f548b8e2f38675b5010f71fab1f0aa778a374863361d7f9",
+  "test_manifest": "Sensors_Post_Review/Round_2/Independent_E2E/test_manifest.jsonl",
+  "whole_plant": {
+    "path": "Sensors_Post_Review/Round_2/Independent_E2E/whole_plant_model/fit/weights/best.pt",
+    "sha256": "45f4339c2ffd1f08cfc132503c4e3e8e2d58a99a83999a98431db7941bb14a26"
+  },
+  "species": {
+    "path": "Sensors_Post_Review/Round_2/Independent_E2E/species_model/final.keras",
+    "sha256": "4509c0354d2fac7b37ea9e969dac78ad3427e6249b8dd9d8cd3a913d3022ddf1"
+  },
+  "leaf_models": {
+    "01": {
+      "path": "Sensors_Post_Review/Round_2/Independent_E2E/leaf_models/01/stage2/weights/best.pt",
+      "sha256": "23f2e7981d9084be35df49e5a8c993a7f8d079789ffe3382720f53401e8e4ffc"
+    },
+    "02": {
+      "path": "Sensors_Post_Review/Round_2/Independent_E2E/leaf_models/02/stage2/weights/best.pt",
+      "sha256": "6e63ee2b8b9a23dc3245761719afded83b40e0139ce0c8c6c987eebb590ff2e7"
+    },
+    "03": {
+      "path": "Sensors_Post_Review/Round_2/Independent_E2E/leaf_models/03/stage2/weights/best.pt",
+      "sha256": "7a74769a175eb7ec1168e3426977b593d57dff26e58af936be554d95a120cf19"
+    },
+    "04": {
+      "path": "Sensors_Post_Review/Round_2/Independent_E2E/leaf_models/04/stage2/weights/best.pt",
+      "sha256": "7e9a5ba121ce25c47c7edd758e1c62b1aaa64cd261e6400c2c07f0e59b677f45"
+    },
+    "05": {
+      "path": "Sensors_Post_Review/Round_2/Independent_E2E/leaf_models/05/stage2/weights/best.pt",
+      "sha256": "bdae2fd3d5fb32f2dbd0b825f9f3c4cc56d4043bb4a6520713afe25113b69e28"
+    },
+    "06": {
+      "path": "Sensors_Post_Review/Round_2/Independent_E2E/leaf_models/06/stage2/weights/best.pt",
+      "sha256": "d4725ed8a7aafec81175b3f8f7efc7eecd21a991d6c753e04a0bc5b6a16e9344"
+    },
+    "07": {
+      "path": "Sensors_Post_Review/Round_2/Independent_E2E/leaf_models/07/stage2/weights/best.pt",
+      "sha256": "70edcd0f55bcf7f98537fc12168a13c9d62d97c5fbcada49ca270f327bef3454"
+    },
+    "08": {
+      "path": "Sensors_Post_Review/Round_2/Independent_E2E/leaf_models/08/stage2/weights/best.pt",
+      "sha256": "1cae8cb7e0dbfc1cd4b52663fe6f3c77fcafee1ea5dc578b7c04867e75827ea2"
+    },
+    "09": {
+      "path": "Sensors_Post_Review/Round_2/Independent_E2E/leaf_models/09/stage2/weights/best.pt",
+      "sha256": "c53212974977b79e3d67df464affe3e647580c4c65bec5844a10f478332d17be"
+    },
+    "10": {
+      "path": "Sensors_Post_Review/Round_2/Independent_E2E/leaf_models/10/stage2/weights/best.pt",
+      "sha256": "cea26ae1691bcde5f222a6edf57175d228003ea297d37cb915ea7aabb881ae88"
+    },
+    "11": {
+      "path": "Sensors_Post_Review/Round_2/Independent_E2E/leaf_models/11/stage2/weights/best.pt",
+      "sha256": "310358256b7b14484e7131087899d851cc75528929e3d5542d8382ac4e4bec1d"
+    },
+    "12": {
+      "path": "Sensors_Post_Review/Round_2/Independent_E2E/leaf_models/12/stage2/weights/best.pt",
+      "sha256": "d2fc0bd39267d82a459566e3d9008c3cc452de0c59dc2d8cbc77c4f23bd7e624"
+    },
+    "13": {
+      "path": "Sensors_Post_Review/Round_2/Independent_E2E/leaf_models/13/stage2/weights/best.pt",
+      "sha256": "cff3e3f8efceeec88d3f8b91ebb4c9aa1e90eba1ac017ec0042a2e48d64f0202"
+    },
+    "14": {
+      "path": "Sensors_Post_Review/Round_2/Independent_E2E/leaf_models/14/stage2/weights/best.pt",
+      "sha256": "582cdd75dcb365e0aeb0966d0ff569d11bdc0cf66844163a4a7f4b4c49e466fc"
+    },
+    "15": {
+      "path": "Sensors_Post_Review/Round_2/Independent_E2E/leaf_models/15/stage2/weights/best.pt",
+      "sha256": "0ec0c3dbee9699891efd244a06560ef56c536cc55ac2a9931d07de300171acd5"
+    }
+  },
+  "treatment_models": {
+    "01_B_to_L": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/02_environment_holdout/models/01_B_to_L/final.keras",
+      "sha256": "5959ff9baee463a99cc8af71385da32997599fae12c288dcb3d0e84365e5be74"
+    },
+    "01_L_to_B": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/02_environment_holdout/models/01_L_to_B/final.keras",
+      "sha256": "21250d2f6a6c988d7c571c7617d7952af2f5d012133979000f77f4bcde837dd6"
+    },
+    "02_B_to_L": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/02_environment_holdout/models/02_B_to_L/final.keras",
+      "sha256": "839fb1bbd2a916e35f9c23e1692521753b70e74f7d567d6b6995088d4b971720"
+    },
+    "02_L_to_B": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/02_environment_holdout/models/02_L_to_B/final.keras",
+      "sha256": "d191c63aaef726ee4c73689c1f49c575a9a7801a99a457b297066f81912fb48d"
+    },
+    "03_B_to_L": {
+      "path": "Sensors_Post_Review/R1_Comment1_SixClass_LOEO_20261112/models/03_B_to_L/final.keras",
+      "sha256": "3bf42ae0686013a677ac85445f331b367b7dcadcdbed8c79e4dc35b9eac9678b"
+    },
+    "03_L_to_B": {
+      "path": "Sensors_Post_Review/R1_Comment1_SixClass_LOEO_20261112/models/03_L_to_B/final.keras",
+      "sha256": "c7da88c456af37d0964082485162be398a8f56524827a848e351eb3918ff9271"
+    },
+    "04_B_to_L": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/02_environment_holdout/models/04_B_to_L/final.keras",
+      "sha256": "26e335d20bbf5e473e6736c636b35a7e486c68b74b17dae2d96871e3971f9cf1"
+    },
+    "04_L_to_B": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/02_environment_holdout/models/04_L_to_B/final.keras",
+      "sha256": "0f56a1f6fa8b97c06743c08171d46f7f0366b135fe999afdd9ba6e8293239c07"
+    },
+    "05_B_to_L": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/02_environment_holdout/models/05_B_to_L/final.keras",
+      "sha256": "58f3fd63ae2e6eb29387661ee2c0cf7e8fb77e580df39c3df8525cf1aa2d3899"
+    },
+    "05_L_to_B": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/02_environment_holdout/models/05_L_to_B/final.keras",
+      "sha256": "85946801bec8db206dfbf85110140da0e4d189998c6dba881aef48b8ee56408f"
+    },
+    "06_B_to_L": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/02_environment_holdout/models/06_B_to_L/final.keras",
+      "sha256": "0f254d887532262a6690ab92ebabedb9af5f25b4b10eccaf8789d5fdf7fec3c5"
+    },
+    "06_L_to_B": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/02_environment_holdout/models/06_L_to_B/final.keras",
+      "sha256": "c677ab4dda64af389249cb6420aaa454e2ce4d8e3c8d0bd10b0e4338a8fcc070"
+    },
+    "07_B_to_L": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/02_environment_holdout/models/07_B_to_L/final.keras",
+      "sha256": "f64c29b07b94ca97cb1abeeb37a3fbf52414df3c259a522ee5704035cc18e633"
+    },
+    "07_L_to_B": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/02_environment_holdout/models/07_L_to_B/final.keras",
+      "sha256": "20892eca80d2f85e59384aa3cc2132bf21d98dc5522394e5a02175bb98e25002"
+    },
+    "08_B_to_L": {
+      "path": "Sensors_Post_Review/R1_Comment1_SixClass_LOEO_20261112/models/08_B_to_L/final.keras",
+      "sha256": "3dbbcd008ccc3e44baf92b21407809ce173e9899f50796cca4350381e57c8350"
+    },
+    "08_L_to_B": {
+      "path": "Sensors_Post_Review/R1_Comment1_SixClass_LOEO_20261112/models/08_L_to_B/final.keras",
+      "sha256": "d20e9acc3e7afd4a78d5eec1a1e7014a0f4cb219acc0e2010377890e108a8dbf"
+    },
+    "09_B_to_L": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/02_environment_holdout/models/09_B_to_L/final.keras",
+      "sha256": "a5622983611de2b27b6d6f604ecdd3619a391b7004c1e416d441a36d6e552c3a"
+    },
+    "09_L_to_B": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/02_environment_holdout/models/09_L_to_B/final.keras",
+      "sha256": "fff9a6939f352c1949896476aff97c4337ea0257733806bdda18b0a9fedab902"
+    },
+    "10_B_to_L": {
+      "path": "Sensors_Post_Review/R1_Comment1_SixClass_LOEO_20261112/models/10_B_to_L/final.keras",
+      "sha256": "a19ae838d9a88e4bbe737d82ed756f9f1df2af532a576b5ce79d35b9b0fc6e16"
+    },
+    "10_L_to_B": {
+      "path": "Sensors_Post_Review/R1_Comment1_SixClass_LOEO_20261112/models/10_L_to_B/final.keras",
+      "sha256": "a2f1f45cff8da2b7cf691351c946510afa9085f94e1d2f1fdeb0a80d9aadc5fd"
+    },
+    "11_B_to_L": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/02_environment_holdout/models/11_B_to_L/final.keras",
+      "sha256": "b6dbfab7a0ba3ef8d499bb1faea707f3941a6a84465d28afc8c7f836e47c38f0"
+    },
+    "11_L_to_B": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/02_environment_holdout/models/11_L_to_B/final.keras",
+      "sha256": "c7b916ed922543118ca2d20270a562eff8d8fb0993b35a1373ae45a04d4ec258"
+    },
+    "12_B_to_L": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/02_environment_holdout/models/12_B_to_L/final.keras",
+      "sha256": "c30961520f9da8b4a7024910bc38f00902ce0a235c47f27953513ae2a48ea620"
+    },
+    "12_L_to_B": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/02_environment_holdout/models/12_L_to_B/final.keras",
+      "sha256": "566f912cf80c876eee9fb21b8b2640a77e3d8cedeb1af56e5fd75b731a64230a"
+    },
+    "13_B_to_L": {
+      "path": "Sensors_Post_Review/R1_Comment1_SixClass_LOEO_20261112/models/13_B_to_L/final.keras",
+      "sha256": "fa767d4d141d7070cccce4ee238c1836c51eb1d22264339d720bd0feb1ca78a9"
+    },
+    "13_L_to_B": {
+      "path": "Sensors_Post_Review/R1_Comment1_SixClass_LOEO_20261112/models/13_L_to_B/final.keras",
+      "sha256": "8159084f85f4ba8f39595ed49fec5781a54b337768537425505fe224dcc4a65d"
+    },
+    "14_B_to_L": {
+      "path": "Sensors_Post_Review/R1_Comment1_SixClass_LOEO_20261112/models/14_B_to_L/final.keras",
+      "sha256": "7909d454e130e4b93a1e02595afd824c2bf8d8872b12b3f2aae985af5fab50ee"
+    },
+    "14_L_to_B": {
+      "path": "Sensors_Post_Review/R1_Comment1_SixClass_LOEO_20261112/models/14_L_to_B/final.keras",
+      "sha256": "0c731fbfec334c89d88c68ccd2757eaa343879cfc4411769286829db3b9255bc"
+    },
+    "15_B_to_L": {
+      "path": "Sensors_Post_Review/R1_Comment1_SixClass_LOEO_20261112/models/15_B_to_L/final.keras",
+      "sha256": "3a06ddb4cd5fc82af0afcafd939b32bf25072ca128c7c955bdcd10d98f6013f9"
+    },
+    "15_L_to_B": {
+      "path": "Sensors_Post_Review/R1_Comment1_SixClass_LOEO_20261112/models/15_L_to_B/final.keras",
+      "sha256": "bc59785647f36360af433fbbcff28550721267a424ba90f2af40045f876722c4"
+    }
+  },
+  "photo_random_models": {
+    "01_A_to_B": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/03_image_random_control/models/01_A_to_B/final.keras",
+      "sha256": "4290c6d1369aa3cbfbf5cd8982f284ea844968861dc3b00fb40f1a56fc00676a"
+    },
+    "01_B_to_A": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/03_image_random_control/models/01_B_to_A/final.keras",
+      "sha256": "84c3c24d9086918dc5054ec6448ee6bfe5fbc5d95b339a5e41ba7e711cfad17e"
+    },
+    "02_A_to_B": {
+      "path": "Sensors_Post_Review/Round_2/Final_Pipeline_Evaluation/paired_control/models/02_A_to_B/final.keras",
+      "sha256": "ac296237b4b140978aaa6ff93ace1d943ed1d101689f9699c9cd01f4ed6ed4e2"
+    },
+    "02_B_to_A": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/03_image_random_control/models/02_B_to_A/final.keras",
+      "sha256": "e9df603ce18d0455210da6b3455cd539eb0b39798016de4aa83c42c1b1b564b6"
+    },
+    "03_A_to_B": {
+      "path": "Sensors_Post_Review/Round_2/Final_Pipeline_Evaluation/paired_control/models/03_A_to_B/final.keras",
+      "sha256": "207f63c355e8dd8eff1ae37e5354c3da4760c62479268bd1f8658429b6ca2aa3"
+    },
+    "03_B_to_A": {
+      "path": "Sensors_Post_Review/Round_2/Final_Pipeline_Evaluation/paired_control/models/03_B_to_A/final.keras",
+      "sha256": "963ae24bfae9eee065ab5843c0be6e2da63ce329b6b50968cf35b089d56dfedd"
+    },
+    "04_A_to_B": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/03_image_random_control/models/04_A_to_B/final.keras",
+      "sha256": "43ae21c088c950e57414842eda7814967b85397d0c70d518dd0a3165fda34c86"
+    },
+    "04_B_to_A": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/03_image_random_control/models/04_B_to_A/final.keras",
+      "sha256": "5cd16ed08a1d2489d6375f6fc5336ac9aeb8785b423058789e6122bfee125e42"
+    },
+    "05_A_to_B": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/03_image_random_control/models/05_A_to_B/final.keras",
+      "sha256": "30d8cea3556acb10944fd5cda38c68b5bb724139425c99a54688c1ce1d5e8bdb"
+    },
+    "05_B_to_A": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/03_image_random_control/models/05_B_to_A/final.keras",
+      "sha256": "786b3fc65dcd660dbd6af870d5240de8c87dc009ffcee536be8055b4c2663ab8"
+    },
+    "06_A_to_B": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/03_image_random_control/models/06_A_to_B/final.keras",
+      "sha256": "e8d6797fe32506c1a8bdfce5d8b6d43ee4e9bd76a1eeb6fe1df758bd845d2ccb"
+    },
+    "06_B_to_A": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/03_image_random_control/models/06_B_to_A/final.keras",
+      "sha256": "3626cbbc0855cad24973c5bbd8c5c6e56143d38a1d107e111febd1a5baf005e4"
+    },
+    "07_A_to_B": {
+      "path": "Sensors_Post_Review/Round_2/Final_Pipeline_Evaluation/paired_control/models/07_A_to_B/final.keras",
+      "sha256": "42298ed2eb2ef2b748d3b0a7a0e51f7afe6a1aee9b3fdc404dc774f85310c143"
+    },
+    "07_B_to_A": {
+      "path": "Sensors_Post_Review/Round_2/Final_Pipeline_Evaluation/paired_control/models/07_B_to_A/final.keras",
+      "sha256": "2a4db3d9c800b1febe0b88fcd740f5d6fe721922877d64fbacfadab4ea3dce68"
+    },
+    "08_A_to_B": {
+      "path": "Sensors_Post_Review/Round_2/Final_Pipeline_Evaluation/paired_control/models/08_A_to_B/final.keras",
+      "sha256": "4f636ed115f2d256c0274a826d659ad9674a3fc226a5c2bea2b6c0e2ca93ce39"
+    },
+    "08_B_to_A": {
+      "path": "Sensors_Post_Review/R1_Comment1_SixClass_RandomControl_20261112/models/08_B_to_A/final.keras",
+      "sha256": "9a47063757d08b6ffc8036c7ef4b63178900534e4b2769f773509211490e62a3"
+    },
+    "09_A_to_B": {
+      "path": "Sensors_Post_Review/Round_2/Final_Pipeline_Evaluation/paired_control/models/09_A_to_B/final.keras",
+      "sha256": "e6ab33ef8f6511759dd89ad3713197b6d3832e2dec49e8c4f4c30a54da9d2a4f"
+    },
+    "09_B_to_A": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/03_image_random_control/models/09_B_to_A/final.keras",
+      "sha256": "08ca08e4d66d18b5d0076340c9be04b2e854cb8571ca8521630b8cc2ab234bb7"
+    },
+    "10_A_to_B": {
+      "path": "Sensors_Post_Review/R1_Comment1_SixClass_RandomControl_20261112/models/10_A_to_B/final.keras",
+      "sha256": "c927221d118d83f1b29105ae415236d8e721b6b1e00f656b4ace9c7289aa0744"
+    },
+    "10_B_to_A": {
+      "path": "Sensors_Post_Review/R1_Comment1_SixClass_RandomControl_20261112/models/10_B_to_A/final.keras",
+      "sha256": "f4057b3a24164261c00aafca25d06bb98894c5cbc519f56321516a53c5149453"
+    },
+    "11_A_to_B": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/03_image_random_control/models/11_A_to_B/final.keras",
+      "sha256": "1caf19106e1e2a5fdeecdc9faf66c89d1e7ead377a419ff0b54d62e9d35af96f"
+    },
+    "11_B_to_A": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/03_image_random_control/models/11_B_to_A/final.keras",
+      "sha256": "0718b38e424c6a4ab48e7ad60a10c68fd015125e8297c77446f4dc639a4730ca"
+    },
+    "12_A_to_B": {
+      "path": "Sensors_Post_Review/All15_Experiments_20261115/03_image_random_control/models/12_A_to_B/final.keras",
+      "sha256": "0fca6b136d83a4e8b1bb79eaa6e4000776c0564bbd98c894a00c6996474925db"
+    },
+    "12_B_to_A": {
+      "path": "Sensors_Post_Review/Round_2/Final_Pipeline_Evaluation/paired_control/models/12_B_to_A/final.keras",
+      "sha256": "c04b945134c79f9538b03a6459c9955f5dba64bfa76a581c1eb37063cd83e836"
+    },
+    "13_A_to_B": {
+      "path": "Sensors_Post_Review/R1_Comment1_SixClass_RandomControl_20261112/models/13_A_to_B/final.keras",
+      "sha256": "96104c82997f53a90f9312df7969ce1a3d3bdeaddf4d1b2dac4c16b13170a605"
+    },
+    "13_B_to_A": {
+      "path": "Sensors_Post_Review/Round_2/Final_Pipeline_Evaluation/paired_control/models/13_B_to_A/final.keras",
+      "sha256": "bc7971553d0a4097a8311bacc46f52450bf587afa925a505a0726b1026e410fb"
+    },
+    "14_A_to_B": {
+      "path": "Sensors_Post_Review/R1_Comment1_SixClass_RandomControl_20261112/models/14_A_to_B/final.keras",
+      "sha256": "c610aa1c5a1d981cd170d7c131a334647c5463edce2550b5f1538693892045ac"
+    },
+    "14_B_to_A": {
+      "path": "Sensors_Post_Review/R1_Comment1_SixClass_RandomControl_20261112/models/14_B_to_A/final.keras",
+      "sha256": "84e4de1b5b1d999c14f085f733fc3b15228b06bf3e0352cd69283eed68a52240"
+    },
+    "15_A_to_B": {
+      "path": "Sensors_Post_Review/Round_2/Final_Pipeline_Evaluation/paired_control/models/15_A_to_B/final.keras",
+      "sha256": "cba125ce65c6475a14d5cc8f391f470e55bbde410b7dc406bbb24bfc8a92e282"
+    },
+    "15_B_to_A": {
+      "path": "Sensors_Post_Review/R1_Comment1_SixClass_RandomControl_20261112/models/15_B_to_A/final.keras",
+      "sha256": "66328ca74fccd7b3037eaeef88c3d3111efc1d43906d0f833eec369201800f26"
+    }
+  }
+}
