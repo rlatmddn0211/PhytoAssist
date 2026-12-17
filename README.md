@@ -1,7 +1,44 @@
 # PhytoAssist
 
+<a href="./paper/sensors-26-07975.pdf"><img align="right" width="145" src="./paper/page-1.png" alt="First page of PhytoAssist. Open the full 18-page paper."></a>
+
+**[Read the paper on GitHub](./paper/sensors-26-07975.pdf)** · [Download PDF](https://raw.githubusercontent.com/rlatmddn0211/PhytoAssist/main/paper/sensors-26-07975.pdf) · [Publisher's page](https://www.mdpi.com/1424-8220/26/24/7975)
+
+**PhytoAssist: Image-Based Watering Decision Support for Indoor Plants and the Effect of Evaluation Protocol on Irrigation-Treatment Classification**
+
+Seungwoo Kim\*, Jungwoo Kim\*, Serih Yu, Yerin Song, Yeongju Sim, Minjun Choi, Suwon Kang, and Heenam Yoon  
+<sub>\* Equal contribution and shared first authorship</sub>
+
+*Sensors* **26**(24), 7975 · 16 December 2026 · DOI `10.3390/s26247975`  
+<sub>© 2026 the authors. The published PDF and its first-page preview are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).</sub>
+
+<br clear="right">
+
+<details>
+<summary>Cite this paper (BibTeX)</summary>
+
+```bibtex
+@article{kim2026phytoassist,
+  author = {Kim, Seungwoo and Kim, Jungwoo and Yu, Serih and Song, Yerin and
+            Sim, Yeongju and Choi, Minjun and Kang, Suwon and Yoon, Heenam},
+  title = {{PhytoAssist}: Image-Based Watering Decision Support for Indoor Plants
+           and the Effect of Evaluation Protocol on Irrigation-Treatment Classification},
+  journal = {Sensors},
+  year = {2026},
+  volume = {26},
+  number = {24},
+  pages = {7975},
+  doi = {10.3390/s26247975},
+  url = {https://www.mdpi.com/1424-8220/26/24/7975}
+}
+```
+
+</details>
+
+## Overview
+
 PhytoAssist uses plant photographs and a scheduling rule to propose candidate watering
-or reassessment dates. Table 1 of the manuscript describes the roles below.
+or reassessment dates. Table 1 of the paper describes the roles below.
 
 ## Prototype app
 
